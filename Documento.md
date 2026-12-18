@@ -22,7 +22,9 @@
 
 ### Riccardo Mazza
 • Implementazione del motore d'asta interattivo per l'aggiudicazione delle nuove centrali tra i giocatori (gestione rilanci, passaggi di turno, controllo fondi).
+
 • Calcolo del bilancio di fine round (incasso tariffe città, applicazione penali, calcolo Carbon Tax progressiva, verifica condizione di bancarotta).
+
 • Sviluppo completo della View (rigorosamente separata dal modello) e del parser dei comandi amministratore.
 
 ## Scadenze
